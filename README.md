@@ -1,6 +1,8 @@
 # Yatra Desk: Travel Planning and Booking Platform
 
-Deployment link: https://yatridesk-frontend.vercel.app/?utm_source=chatgpt.com
+Deployment link: https://yatridesk-frontend.vercel.app/
+
+
 Capstone Project 7, Full-Stack Web Development. Travellers explore destinations, plan day-wise
 itineraries and book packages. Travel partners manage packages and decide on requests. Admins
 manage the whole platform. Payment is simulated for project testing.
