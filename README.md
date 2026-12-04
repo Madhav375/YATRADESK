@@ -1,5 +1,6 @@
 # Yatra Desk: Travel Planning and Booking Platform
 
+Deployment link: https://yatridesk-frontend.vercel.app/?utm_source=chatgpt.com
 Capstone Project 7, Full-Stack Web Development. Travellers explore destinations, plan day-wise
 itineraries and book packages. Travel partners manage packages and decide on requests. Admins
 manage the whole platform. Payment is simulated for project testing.
@@ -77,12 +78,6 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173
-
-On Mac or Linux the commands are the same.
-
-> `npm run seed` **erases the database** and loads the initial records again. Run it once at the start,
-> or whenever you want a clean local setup.
 
 ## Environment variables
 
@@ -102,9 +97,7 @@ Environment files are not included because they contain machine-specific setting
 
 Restart the server after changing a `.env` file.
 
-For Atlas, set
-`MONGO_URI=mongodb+srv://USER:PASSWORD@YOURCLUSTER.mongodb.net/travel_booking`
-and add your IP address under Network Access in Atlas.
+
 
 ## Local accounts
 
@@ -144,7 +137,7 @@ git push -u origin main
 Run `git status` before pushing and confirm that no `.env` file is listed. Keep committing as you
 make your own changes.
 
-## Deployment (optional)
+## Deployment 
 
 1. Database: MongoDB Atlas.
 2. Backend on Render or Railway: root folder `backend`, build `npm install`, start `npm start`.
@@ -163,8 +156,3 @@ Change the initial passwords on any public deployment.
 - Images are added as links or file paths; there is no file upload.
 - Seat checks are not locked against two requests arriving at the same instant.
 
-## Credits
-
-Built with the libraries listed above. Fonts: Bricolage Grotesque and Source Sans 3 (Google Fonts).
-Destination cards use regular travel photographs loaded from Unsplash. Initial people and companies are fictional. Initial code was generated with AI assistance (Claude); follow your course's policy on
-declaring this.
